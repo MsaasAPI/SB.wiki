@@ -1,1 +1,1 @@
-Refer to MSaaS Case API wiki page [Get Started with VS Code Java Console Application](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code---Java-Console-Application).
+Refer to MSaaS Case API wiki page [Get Started with VS Code for Java](https://github.com/MsaasAPI/API/wiki/Get-Started-with-VS-Code-for-Java).
