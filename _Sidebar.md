@@ -12,4 +12,6 @@
 #### VS Code
 + Get Started
 
-# [REFERENCES](https://github.com/MsaasAPI/SB/wiki/References)
+# REFERENCES
++ [External References](https://github.com/MsaasAPI/SB/wiki/References)
++ [Git Partial Download](https://github.com/MsaasAPI/API/wiki/Download-Certain-Project-from-Git-Repository)
