@@ -7,6 +7,7 @@
 # JAVA
 #### VS Code
 + [Get Started](https://github.com/MsaasAPI/SB/wiki/Get-Started-with-VS-Code-Java-Console-Application)
++ [Start from Scratch](https://github.com/MsaasAPI/API/wiki/Get-Started-with-Skeleton-Project) <sup>*optional*</sup>
 
 # NODEJS
 #### VS Code
