@@ -21,7 +21,6 @@
         at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1603)
         at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)
     ```
-    ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/052.png)
 + Analysis: For Azure Service Bus package version 1.2.8 or later, [registerMessageHandler is deprecated](https://github.com/Azure/azure-service-bus-java/compare/1.2.7...master).
     ```
     [Java] The method registerMessageHandler(IMessageHandler, MessageHandlerOptions) 
