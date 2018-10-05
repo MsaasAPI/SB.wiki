@@ -52,24 +52,21 @@
 11. Press **F5** key to launch the debugger. During the first-time launch, select **Java** for the following pop-up query if prompted.
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/030.png)
 
-12. If *log4j* verbose option is activated, hundreds of message lines may appear on console. Verify there is no error.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/068.png)
+12. The console should look something like this, if any message comes in.
+![](https://github.com/MsaasAPI/SB/blob/master/Java/Images/001.png)
 
-13. Click [*Explorer*](https://code.visualstudio.com/docs/getstarted/userinterface#_explorer) icon on activity bar.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/007.png)
-
-14. Click **Logs** folder (This folder shall be automatically created during the project initial run).
+13. Click **Logs** folder (This folder shall be automatically created during the project initial run).
 ![](https://github.com/MsaasAPI/API/blob/master/Java/Images/069.png)
 
-15. Click the first ever log file created under **Logs** folder, and log file will be opened on the right.
-![](https://github.com/MsaasAPI/API/blob/master/Java/Images/070.png)
+14. Click the first ever log file created under **Logs** folder, and log file will be opened on the right.
+![](https://github.com/MsaasAPI/SB/blob/master/Java/Images/002.png)
 
-16. The log generally contains at least one of the following:
-    + Case number of a new case just created.
-    + Case JSON of the case just created.
-    + HTTP Status Code (200, 201, 204, etc).
+15. The log generally contains at least one of the following, depending on the provisioned SB Subscription version:
+    + Event type.
+    + Update Details.
+    + Body.
 
-17. If no error is found in log file and on the console, we are ready to take deep look at the source code.
+16. If no error is found in log file and on the console, we are ready to take deep look at the source code.
 
 # DEMO01 ANATOMY
 1. This project is architected in such a way that all Java codes are condensed in one single file **Project.java**, at the expense of poor object-oriented design. Only two files warrants our attention:
