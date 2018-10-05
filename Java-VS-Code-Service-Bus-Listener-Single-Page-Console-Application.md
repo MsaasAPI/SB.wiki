@@ -68,6 +68,7 @@
 
 16. If no error is found in log file and on the console, we are ready to take deep look at the source code.
 
+
 # DEMO01 ANATOMY
 1. This project is architected in such a way that all Java codes are condensed in one single file **Project.java**, at the expense of poor object-oriented design. Only two files warrants our attention:
     + *Program.java*: Java codes.
